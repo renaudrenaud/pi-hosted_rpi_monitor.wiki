@@ -16,4 +16,5 @@ With this experience, I think I have learn 2 or 3 things:
 | Raspberry Pi Zero 2W  | X16 - Player audio with squeezelite and pixel server - overclocked|     BCM2835@1.3 459MiB  | Raspbian GNU/Linux 10 (buster) armv7l |
 | Orange Pi 800         | with Manjaro, for tests                                           |     RK3399@1.4 3868MiB  | 5.18.5-4-MANJARO-ARM |
 
-
+**Note**
+Also installed on "real computers" like Ryzen or Xeon processors with huge amount of cores, CPU power and RAM. But it's another story!
