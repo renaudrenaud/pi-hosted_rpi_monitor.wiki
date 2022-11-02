@@ -2,7 +2,7 @@ Raspberry Pi Docker Monitor is one of the stack offered by pi-hosted Templates l
 
 It is "_A monitoring solution for Docker hosts and containers with [Prometheus](https://prometheus.io/), [Grafana](http://grafana.org/), [cAdvisor](https://github.com/google/cadvisor), [NodeExporter](https://github.com/prometheus/node_exporter)_".
 
-NovaSpirit as a video on the subject: [Raspberry Pi Docker Monitoring](https://www.youtube.com/watch?v=IoD3vFuep64&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=8) and some [documentation is already here](https://github.com/novaspirit/pi-hosted/blob/master/docs/rpi_docker_monitor.md).
+NovaSpirit has a video on the subject: [Raspberry Pi Docker Monitoring](https://www.youtube.com/watch?v=IoD3vFuep64&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=8) and some [documentation is already here](https://github.com/novaspirit/pi-hosted/blob/master/docs/rpi_docker_monitor.md).
 
 Grafana is used to show the monitoring information via a "dashboard":
 
@@ -20,8 +20,10 @@ And if you install the monitoring stack on many SBC, it means you install each t
 
 ![rpi_monitor_01](https://user-images.githubusercontent.com/9823965/199181635-f3c54a5d-a3d2-4fca-b34b-6b0040d52d5f.png)
 
-[Prometheus](https://prometheus.io/) is a time serie database, where the monitoring information is stored
-[Grafana](https://grafana.com/) is difficult to define, let's say it manages dashboards using data from many data sources.
+On this tack, let's pay attention to these two containers:
+
+* [Prometheus](https://prometheus.io/) is a time serie database, where the monitoring information is stored
+* [Grafana](https://grafana.com/) is difficult to define, let's say it manages dashboards using data from many data sources.
 
 But when you have many SBC, maybe it's better to use only one **Grafana** connected to different Prometheus, showing the different dashboards from each card. This way, there is plenty of positive side effects:
 * you can remove grafana container on each cards, except the one dedicated to grafana, and save few CPU and RAM
