@@ -116,7 +116,7 @@ If you do not want to do the data source change manually you change it directly 
 Select Dashboards Settings (top right) and then click on **Json Model** button:
 
 
-
+![rpi_monitor_12](https://user-images.githubusercontent.com/9823965/199411916-45bfec66-1b75-44a5-965c-4b0bf7dbeedb.png)
 
 
 
