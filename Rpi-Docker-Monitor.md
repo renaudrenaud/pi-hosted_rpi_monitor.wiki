@@ -95,11 +95,25 @@ Then click on the **Save As** button, find a clever name for your new dashboard 
 
 Open the new Dashboard you've created with **Save As** function for changing the data source. There is many ways to do the operation, but here the simpler one. This operation has to be done for each panel.
 
-Click on the title and then use **Edit** menu:
+Click on the panel's title and then use **Edit** menu:
 
 ![rpi_monitor_10](https://user-images.githubusercontent.com/9823965/199390211-c5261d39-e00a-46cf-ad13-f31a7ed160c2.png)
 
+Then on the bottom left, select the data source you want for the panel(s).
 
+![rpi_monitor_11](https://user-images.githubusercontent.com/9823965/199390493-0ff12e1f-25c1-4d6c-9bfa-844d8506a9cd.png)
+
+To apply this change, click on the top right button **Apply**.
+
+Repeat for each panel.
+
+***
+
+### Bonus for copy paste experts
+
+If you do not want to do the data source change manually you change it directly on the json dashboard file.
+
+Select Dashboards Settings (top right) and then click on **Json Model** button:
 
 
 
