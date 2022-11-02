@@ -89,5 +89,20 @@ Then click on the **Save As** button, find a clever name for your new dashboard 
 
 ![rpi_monitor_09](https://user-images.githubusercontent.com/9823965/199389543-45c6b42f-aec8-4eb0-ae0b-373d97691ca8.png)
 
+***
+
+### Changing panel data source
+
+Open the new Dashboard you've created with **Save As** function for changing the data source. There is many ways to do the operation, but here the simpler one. This operation has to be done for each panel.
+
+Click on the title and then use **Edit** menu:
+
+![rpi_monitor_10](https://user-images.githubusercontent.com/9823965/199390211-c5261d39-e00a-46cf-ad13-f31a7ed160c2.png)
+
+
+
+
+
+
 
 
