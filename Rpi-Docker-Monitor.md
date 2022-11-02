@@ -109,14 +109,22 @@ Repeat for each panel.
 
 ***
 
-### Bonus for copy paste experts
+### Bonus for "copy/paste" experts
 
 If you do not want to do the data source change manually you change it directly on the json dashboard file.
 
 Select Dashboards Settings (top right) and then click on **Json Model** button:
 
+In the json text, search for the "datasource" key and change the old one for the new one.
 
 ![rpi_monitor_12](https://user-images.githubusercontent.com/9823965/199411916-45bfec66-1b75-44a5-965c-4b0bf7dbeedb.png)
 
+***
 
+## Conclusion
 
+In this page we have seen:
+* we can use one grafana connected to different datasources
+* how to change a panel datasource or in json directly
+
+Grafana is extremely powerful tool and many big organizations use it for dashboarding, monitoring or alerting. Learning a bit on it is not a waste of time.
