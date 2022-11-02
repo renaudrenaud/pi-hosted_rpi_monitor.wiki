@@ -125,8 +125,10 @@ In the json text, search for the "datasource" key and change the old one for the
 
 ## Conclusion
 
-In this page we have seen:
-* we can use one grafana connected to different datasources
-* how to change a panel datasource or in json directly
+In this page we described how to use only one grafana to monitor different SBC. Now we know how to:
+* use one grafana connected to different datasources
+* change a panel datasource in the panel settings or directly in the json description dashboard
+
+Another solution should be storing "monitoring data" only in one prometheus and build some filters on the dashboard.
 
 Grafana is extremely powerful tool and many big organizations use it for dashboarding, monitoring or alerting. Learning a bit on it is not a waste of time.
