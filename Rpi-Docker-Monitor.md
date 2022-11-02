@@ -49,7 +49,7 @@ When it's done, on the dedicated Grafana card follow these steps documented belo
 * "Save as" initial dashboard to create a copy of the original
 * for each panel in the new dashboard change the "local" data source for the new one
 
-
+***
 
 ### Adding a new prometheus source in Grafana
 
@@ -75,6 +75,7 @@ Ok, now we have different data sources! The first one is the local one, the othe
 
 ![rpi_monitor_07](https://user-images.githubusercontent.com/9823965/199199771-0e807c6a-fe92-4cd8-9ba7-c4c2cfe3e43b.png)
 
+***
 
 ### "Save as" initial dashboard to create a copy of the original
 
@@ -83,5 +84,10 @@ Open the initial dashboard and on the top right go to the Dashboard Settings:
 ![rpi_monitor_08](https://user-images.githubusercontent.com/9823965/199386756-1b54e32f-2dce-4b36-af6c-3d2581cba975.png)
 
 
-Then click on the **Save As** button and find a name for your new dashboard and click
+Then click on the **Save As** button, find a clever name for your new dashboard and click on the **Save button**:
+
+
+![rpi_monitor_09](https://user-images.githubusercontent.com/9823965/199389543-45c6b42f-aec8-4eb0-ae0b-373d97691ca8.png)
+
+
 
