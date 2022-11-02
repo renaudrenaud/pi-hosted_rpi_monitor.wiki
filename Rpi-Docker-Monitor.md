@@ -20,12 +20,12 @@ And if you install the monitoring stack on many SBC, it means you install each t
 
 ![rpi_monitor_01](https://user-images.githubusercontent.com/9823965/199181635-f3c54a5d-a3d2-4fca-b34b-6b0040d52d5f.png)
 
-On this tack, let's pay attention to these two containers:
+On this stack, let's pay attention to these two containers:
 
 * [Prometheus](https://prometheus.io/) is a time serie database, where the monitoring information is stored
 * [Grafana](https://grafana.com/) is difficult to define, let's say it manages dashboards using data from many data sources.
 
-But when you have many SBC, maybe it's better to use only one **Grafana** connected to different Prometheus, showing the different dashboards from each card. This way, there is plenty of positive side effects:
+But when you have many SBC, maybe it's better to use only one **Grafana** connected to many **Prometheus**, in order to show, from one Grafana, the different monitoring information from each card. This way, there is plenty of positive side effects offered to your consideration:
 * you can remove grafana container on each cards, except the one dedicated to grafana, and save few CPU and RAM
 * you can use the grafana "kiosk" function to show each dashboard (one dashboard for one card) as a playlist
 * you can build your own dashboard (or more) with the information from different cards, a dashboard like that:
