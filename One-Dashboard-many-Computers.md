@@ -84,6 +84,8 @@ Repeat for each panel except the ones in the first line. After few clicks, you d
 
 ![rpi_synth_05](https://user-images.githubusercontent.com/9823965/199666203-641fbd0e-9343-48e2-88fc-edbdac037362.png)
 
+### Managing a new row
+
 Then use **Add panel** and **Add a new row**
 
 ![rpi_synth_01](https://user-images.githubusercontent.com/9823965/199666572-eefd3ab2-2f46-4d32-bd77-bcd8055a3281.png)
@@ -105,10 +107,16 @@ Nice:
 ![rpi_synth_09](https://user-images.githubusercontent.com/9823965/199667873-cd080e80-8b1a-40ef-9592-c0dbf22afe00.png)
 
 
+### New panels from another SBC
+
+Before adding panels, we add a new row to the dashboard (add panel, add a new row). Name it (ie: "Ender 3"). Then... If you click on the new row on the left:
+
+![rpi_synth_10](https://user-images.githubusercontent.com/9823965/199668566-fbfd78b2-0913-4c0f-886c-73e779777e6f.png)
+
+A kind of handle appears on the right:
 
 
-
-
+![rpi_synth_11](https://user-images.githubusercontent.com/9823965/199668819-26317caa-69a7-4b79-9174-afadbe064c00.png)
 
 
 
