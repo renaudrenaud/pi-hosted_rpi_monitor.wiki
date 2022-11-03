@@ -155,4 +155,5 @@ Congratulations, this panel is showing information from another data source!
 
 Well, well, well... Now you have to repeat for the other panels. Of course you can do this in many other ways. But for your first dashboard experience, you've learn the hard way: congrats!
 
+Final word, I've prepared a [template](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/tree/main/templates) with 3 rows of panel, you just have to change the data source.
 
