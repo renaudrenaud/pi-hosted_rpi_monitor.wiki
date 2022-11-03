@@ -130,8 +130,10 @@ The result is a new panel, but the presentation is bit...
 
 ![rpi_synth_13](https://user-images.githubusercontent.com/9823965/199674236-08ee6ca4-e232-47c2-8d74-87350bb80f5d.png)
 
-Grab the new panel and move it on the added row:
+Grab the new panel (use the title) and move it on the added row:
 
+
+![rpi_synth_14](https://user-images.githubusercontent.com/9823965/199674615-ee64eb15-c338-4376-a0fe-9ccb3dfe42fd.png)
 
 
 
