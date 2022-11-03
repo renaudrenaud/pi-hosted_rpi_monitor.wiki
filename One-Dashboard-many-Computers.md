@@ -6,6 +6,10 @@ Now, we are going to build something like the image below, one Synthetic Dashboa
 
 ![SBC Metrics_01](https://user-images.githubusercontent.com/9823965/199639331-4748d3c2-9df7-4241-95ca-e836b01bd781.png)
 
+
+***
+
+
 ## Prerequisites
 
 To graph data from different SBCs you need:
@@ -18,6 +22,11 @@ To graph data from different SBCs you need:
 ![SBC Metrics_02](https://user-images.githubusercontent.com/9823965/199643900-6660003d-3300-4064-893e-010eb0897117.png)
 
 Some documentation about how to manage the data sources are [readable on this page](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki/Rpi-Docker-Monitor).
+
+
+
+***
+
 
 ## Few things before we start
 
@@ -45,12 +54,24 @@ Below, a dashboard with 5 rows and only 2 are open:
 
 ![rpi_synth_02](https://user-images.githubusercontent.com/9823965/199663467-1efea0d3-7a3b-4923-b745-b193cd04d0cf.png)
 
-You've already understood, for our Synthetic Dashboard, we are going to use **ROWS**.
+You've already understood: for our Synthetic Dashboard, we are going to use **ROWS**.
+
+
+***
 
 
 
+## Building the Synthetic Dashboard
 
+As explained in the prerequisites, you already have the [oijkn dashboard](https://github.com/oijkn/Docker-Raspberry-PI-Monitoring/tree/main/grafana) in your Grafana and all the distinct data sources are configured.
 
+So brows the dashboards and open it, then on top right click on **Dashboard Settings**
+
+![rpi_monitor_08](https://user-images.githubusercontent.com/9823965/199664382-dab60c57-be1e-4b3e-b41c-b6342519b4b3.png)
+
+Then use the **Save As** button to create a copy of this dashboard. Find a nice name for the Dashboard and save it.
+
+![rpi_synth_03](https://user-images.githubusercontent.com/9823965/199664980-2d4e6378-cce6-42f7-a1f2-6f0392fe89c0.png)
 
 
 
