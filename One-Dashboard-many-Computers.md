@@ -14,3 +14,5 @@ To graph data from different SBCs you need:
 * one Grafana container running on an SBC
 * in Grafana: one prometheus data source pointing to each SBC you want to monitor
  
+![SBC Metrics_02](https://user-images.githubusercontent.com/9823965/199643900-6660003d-3300-4064-893e-010eb0897117.png)
+
