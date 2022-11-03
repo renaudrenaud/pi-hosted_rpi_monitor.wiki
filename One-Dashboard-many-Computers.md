@@ -19,4 +19,17 @@ To graph data from different SBCs you need:
 
 Some documentation about how to manage the data sources are [readable on this page](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki/Rpi-Docker-Monitor).
 
+## Few things before we start
+
+Grafana offers a [huge documentation](https://grafana.com/docs/grafana/latest/) but I am pretty sure you will never read it. So please find below few lines of my understanding of Grafana.
+
+* Grafana manages dashboards
+* Each dashboards contains one or more panels
+* Each panel can show a table (like the one from a relational database request) or graphic representation and even a static panel with Markdown text inside
+* Each panel is connected to a data sources
+* Grafana can manages many data sources, Prometheus but also Oracle, PostgreSQL, MySQL, Microsoft SQL Server, Elastic Search ([data source documentation](https://grafana.com/docs/grafana/latest/datasources/))
+
+
+
+
 
