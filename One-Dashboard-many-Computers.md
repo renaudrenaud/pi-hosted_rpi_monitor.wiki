@@ -107,7 +107,7 @@ Nice:
 ![rpi_synth_09](https://user-images.githubusercontent.com/9823965/199667873-cd080e80-8b1a-40ef-9592-c0dbf22afe00.png)
 
 
-### New panels from another SBC
+### Another Row
 
 Before adding panels, we add a new row to the dashboard (add panel, add a new row). Name it (ie: "Ender 3"). Then... If you click on the new row on the left:
 
@@ -117,6 +117,10 @@ A kind of handle appears on the right:
 
 
 ![rpi_synth_11](https://user-images.githubusercontent.com/9823965/199668819-26317caa-69a7-4b79-9174-afadbe064c00.png)
+
+Use this handle do move it below the first row.
+
+### Duplicate a panel
 
 
 
