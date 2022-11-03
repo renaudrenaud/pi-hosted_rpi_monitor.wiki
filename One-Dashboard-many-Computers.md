@@ -65,7 +65,7 @@ You've already understood: for our Synthetic Dashboard, we are going to use **RO
 
 As explained in the prerequisites, you already have the [oijkn dashboard](https://github.com/oijkn/Docker-Raspberry-PI-Monitoring/tree/main/grafana) in your Grafana and all the distinct data sources are configured.
 
-So brows the dashboards and open it, then on top right click on **Dashboard Settings**
+So browse the dashboards list and open this one, then on top right click on **Dashboard Settings**
 
 ![rpi_monitor_08](https://user-images.githubusercontent.com/9823965/199664382-dab60c57-be1e-4b3e-b41c-b6342519b4b3.png)
 
@@ -74,5 +74,14 @@ Then use the **Save As** button to create a copy of this dashboard. Find a nice 
 ![rpi_synth_03](https://user-images.githubusercontent.com/9823965/199664980-2d4e6378-cce6-42f7-a1f2-6f0392fe89c0.png)
 
 
+### Deleting all the panels we do not want
+
+We want only the first line panels, we want to delete all the other panels. Click on the title of the panel and then use **Remove**":
+
+![rpi_synth_04](https://user-images.githubusercontent.com/9823965/199665626-2e24c2ca-28d6-4442-9b1b-24a6791e8c96.png)
+
+Repeat for each panel except the ones in the first line. After few clicks, you dashboard is like this:
+
+![rpi_synth_05](https://user-images.githubusercontent.com/9823965/199666203-641fbd0e-9343-48e2-88fc-edbdac037362.png)
 
 
