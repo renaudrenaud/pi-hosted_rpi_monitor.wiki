@@ -84,4 +84,11 @@ Repeat for each panel except the ones in the first line. After few clicks, you d
 
 ![rpi_synth_05](https://user-images.githubusercontent.com/9823965/199666203-641fbd0e-9343-48e2-88fc-edbdac037362.png)
 
+Then use **Add panel** and **Add a new row**
 
+![rpi_synth_01](https://user-images.githubusercontent.com/9823965/199666572-eefd3ab2-2f46-4d32-bd77-bcd8055a3281.png)
+
+The result is the panels are now in a row:
+
+
+![rpi_synth_06](https://user-images.githubusercontent.com/9823965/199666860-54d12f35-5278-45a8-8baa-526387909d15.png)
