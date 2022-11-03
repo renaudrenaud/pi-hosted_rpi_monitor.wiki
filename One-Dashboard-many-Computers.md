@@ -109,7 +109,7 @@ Nice:
 
 ### Another Row
 
-Before adding panels, we add a new row to the dashboard (add panel, add a new row). Name it (ie: "Ender 3"). Then... If you click on the new row on the left:
+Before adding some panels, we are going to add a new row to the dashboard (add panel, add a new row). Name it (ie: "Ender 3"). Then... If you click on the new row on the left:
 
 ![rpi_synth_10](https://user-images.githubusercontent.com/9823965/199668566-fbfd78b2-0913-4c0f-886c-73e779777e6f.png)
 
@@ -120,9 +120,17 @@ A kind of handle appears on the right:
 
 Use this handle do move it below the first row.
 
-### Duplicate a panel
+### Panel Duplication
 
+Click the panel title then **More** then **Duplicate**:
 
+![rpi_synth_12](https://user-images.githubusercontent.com/9823965/199673929-5abb980c-2e98-44ae-9d5f-1337eb8e13e1.png)
+
+The result is a new panel, but the presentation is bit...
+
+![rpi_synth_13](https://user-images.githubusercontent.com/9823965/199674236-08ee6ca4-e232-47c2-8d74-87350bb80f5d.png)
+
+Grab the new panel and move it on the added row:
 
 
 
