@@ -100,8 +100,10 @@ And then name your row:
 
 ![rpi_synth_08](https://user-images.githubusercontent.com/9823965/199667456-7101ea40-bc5c-4c31-a8d7-283b6c5b52ba.png)
 
+Nice:
 
-The first row is created, let's go for the others.
+![rpi_synth_09](https://user-images.githubusercontent.com/9823965/199667873-cd080e80-8b1a-40ef-9592-c0dbf22afe00.png)
+
 
 
 
