@@ -153,6 +153,6 @@ Congratulations, this panel is showing information from another data source!
 
 ![rpi_synth_17](https://user-images.githubusercontent.com/9823965/199675893-7b4c9e93-e5fd-4b4b-b8d9-d9d6361bb204.png)
 
-Well, well, well... Now you have to repeat for the other panels. Of course some other ways to do this work exist, at the moment the dashboards are defined by a json file, you can imagine an automatic json file generation, or using the grafana API. For your first experience, you've learn the hard way: congrats!
+Well, well, well... Now you have to repeat for the other panels. Of course you can do this in many other ways. But for your first dashboard experience, you've learn the hard way: congrats!
 
 
