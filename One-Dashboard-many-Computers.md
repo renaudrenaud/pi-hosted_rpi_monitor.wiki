@@ -9,8 +9,8 @@ Now, we are going to build something like the image below, one Synthetic Dashboa
 ## Prerequisites
 
 To graph data from different SBCs you need:
-* rpi-monitor stack installed on each computer
-* the prometheus port mapped (ie: 9090:9090) on each container
+* rpi-monitor stack installed on each computer you want to monitor
+* the prometheus port mapped (ie: 9090:9090) on each SBC
 * one Grafana container running on an SBC
-* define one data source for each SBC you want to monitor
+* in Grafana: one prometheus data source pointing to each SBC you want to monitor
  
