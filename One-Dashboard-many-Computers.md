@@ -88,7 +88,28 @@ Then use **Add panel** and **Add a new row**
 
 ![rpi_synth_01](https://user-images.githubusercontent.com/9823965/199666572-eefd3ab2-2f46-4d32-bd77-bcd8055a3281.png)
 
-The result is the panels are now in a row:
-
+The result is visible below,the panels are now in a row:
 
 ![rpi_synth_06](https://user-images.githubusercontent.com/9823965/199666860-54d12f35-5278-45a8-8baa-526387909d15.png)
+
+Click on the Row settings:
+
+![rpi_synth_07](https://user-images.githubusercontent.com/9823965/199667255-b663c3dc-6a33-433f-a93a-0bdcaca9f712.png)
+
+And then name your row:
+
+![rpi_synth_08](https://user-images.githubusercontent.com/9823965/199667456-7101ea40-bc5c-4c31-a8d7-283b6c5b52ba.png)
+
+
+The first row is created, let's go for the others.
+
+
+
+
+
+
+
+
+
+
+
