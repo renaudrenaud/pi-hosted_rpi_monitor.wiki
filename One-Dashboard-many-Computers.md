@@ -34,8 +34,24 @@ So, for our own needs, we can build a dashboard with synthetic information from 
 ## Two lines about Rows
 
 In Grafana we can add a new panel (to show data from data source), but we can also add a new ROW:
+1. click Add Panel
+2. click Add a new row
 
 ![rpi_synth_01](https://user-images.githubusercontent.com/9823965/199661776-61f0ebe0-85bd-4dd0-832e-98a659c6c4a9.png)
+
+Rows are convient because they help to organize the dashboard. You can open or close a row and, very important point, the panels in a closed row are "inactive": they do not request data from a data source and grafana do not render them. It means you can have 100 rows with 10 panels in a dashboard and when you load it, at the moment de rows are closed, no data is loaded from the data source. Otherwise it could take a lot of time to show the dashboard, 1000 data request to wait.
+
+Below, a dashboard with 5 rows and only 2 are open:
+
+![rpi_synth_02](https://user-images.githubusercontent.com/9823965/199663467-1efea0d3-7a3b-4923-b745-b193cd04d0cf.png)
+
+You've already understood, for our Synthetic Dashboard, we are going to use **ROWS**.
+
+
+
+
+
+
 
 
 
