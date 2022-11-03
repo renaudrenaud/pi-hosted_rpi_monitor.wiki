@@ -9,6 +9,7 @@ The project offers a list of templates, some containers or stacks (a list of con
 On this wiki you will find some specific documentation relative to the pi-hosted project:
 
 * Raspberry Pi Docker Monitor with more than one SBC
+* One synthetic dashboard for many Computers
 * My list of SBC using pi-hosted
 
 
