@@ -107,7 +107,7 @@ Nice:
 ![rpi_synth_09](https://user-images.githubusercontent.com/9823965/199667873-cd080e80-8b1a-40ef-9592-c0dbf22afe00.png)
 
 
-### Another Row
+### Adding Another Row
 
 Before adding some panels, we are going to add a new row to the dashboard (add panel, add a new row). Name it (ie: "Ender 3"). Then... If you click on the new row on the left:
 
@@ -126,14 +126,31 @@ Click the panel title then **More** then **Duplicate**:
 
 ![rpi_synth_12](https://user-images.githubusercontent.com/9823965/199673929-5abb980c-2e98-44ae-9d5f-1337eb8e13e1.png)
 
+
 The result is a new panel, but the presentation is bit...
 
 ![rpi_synth_13](https://user-images.githubusercontent.com/9823965/199674236-08ee6ca4-e232-47c2-8d74-87350bb80f5d.png)
 
+
 Grab the new panel (use the title) and move it on the added row:
 
-
 ![rpi_synth_14](https://user-images.githubusercontent.com/9823965/199674615-ee64eb15-c338-4376-a0fe-9ccb3dfe42fd.png)
+
+
+### data source selection
+
+We want to show the data from another data source that the one currently defined. For this click on the title then **Edit**:
+
+![rpi_synth_15](https://user-images.githubusercontent.com/9823965/199675184-cda353dc-c7ea-4be5-8291-f1d8ae772fb3.png)
+
+
+Then select another data source and **Apply**:
+
+![rpi_synth_16](https://user-images.githubusercontent.com/9823965/199675595-128f87e8-4230-42e2-8451-03ff58fdb5d9.png)
+
+
+
+
 
 
 
