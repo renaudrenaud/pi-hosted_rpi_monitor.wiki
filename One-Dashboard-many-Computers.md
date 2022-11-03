@@ -1,6 +1,6 @@
 In this page, we describe how to build ONE dashboard with informations from MANY SBCs. 
 
-Previously we explained here how to connect ONE Grafana to MANY SBCS in order to monitor plenty of computers from one computer.
+Previously we explained here how to [connect ONE Grafana to MANY SBCS](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki/Rpi-Docker-Monitor) in order to monitor plenty of computers from one computer.
 
 Now, we are going to build something like that, one Dashboard build with panels from different computers:
 
