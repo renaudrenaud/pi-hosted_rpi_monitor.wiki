@@ -27,9 +27,15 @@ Grafana offers a [huge documentation](https://grafana.com/docs/grafana/latest/) 
 * Each dashboards contains one or more panels
 * Each panel can show a table (like the one from a relational database request) or graphic representation and even a static panel with Markdown text inside
 * Each panel is connected to a data sources
-* Grafana can manages many data sources, Prometheus but also Oracle, PostgreSQL, MySQL, Microsoft SQL Server, Elastic Search ([data source documentation](https://grafana.com/docs/grafana/latest/datasources/))
+* Grafana can manages many data sources, Prometheus but also PostgreSQL, MySQL, Microsoft SQL Server, Elasticsearch, InfluxDB etc... ([data source documentation](https://grafana.com/docs/grafana/latest/datasources/))
 
+So, for our own needs, we can build a dashboard with synthetic information from different prometheus data source, it means we can monitor many SBCs with the same Dashboard.
 
+## Two lines about Rows
+
+In Grafana we can add a new panel (to show data from data source), but we can also add a new ROW:
+
+![rpi_synth_01](https://user-images.githubusercontent.com/9823965/199661776-61f0ebe0-85bd-4dd0-832e-98a659c6c4a9.png)
 
 
 
