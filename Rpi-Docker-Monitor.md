@@ -1,4 +1,4 @@
-Raspberry Pi Docker Monitor is one of the stack offered by pi-hosted Templates list.
+Raspberry Pi Docker Monitor is one of the stack offered by pi-hosted Templates list, based on the [work from oijkn](https://github.com/oijkn/Docker-Raspberry-PI-Monitoring).
 
 It is "_A monitoring solution for Docker hosts and containers with [Prometheus](https://prometheus.io/), [Grafana](http://grafana.org/), [cAdvisor](https://github.com/google/cadvisor), [NodeExporter](https://github.com/prometheus/node_exporter)_".
 
