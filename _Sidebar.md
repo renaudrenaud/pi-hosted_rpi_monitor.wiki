@@ -1,4 +1,4 @@
 I do not know
-* [home](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki)
-* [Monitoring Computers](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki/Rpi-Docker-Monitor)
-* [3](trois)
+* [Home](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki)
+* [Monitoring many Computers](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki/Rpi-Docker-Monitor)
+* [Tested SBCs](https://github.com/renaudrenaud/pi-hosted_rpi_monitor/wiki/Tested-SBCs-with-Docker---Portainer)
