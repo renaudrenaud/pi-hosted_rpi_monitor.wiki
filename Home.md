@@ -1,6 +1,6 @@
 # More info about pi-hosted
 
-The marvelous [pi-hosted project](https://github.com/novaspirit/pi-hosted) "is a collection of tutorials for hosting a variety of server applications using [Docker](https://www.docker.com/) and [Portainer](https://github.com/portainer/portainer)".
+The marvelous [pi-hosted project](https://github.com/novaspirit/pi-hosted) "_is a collection of tutorials for hosting a variety of server applications using [Docker](https://www.docker.com/) and [Portainer](https://github.com/portainer/portainer)_".
 
 I use this project to manage docker containers with portainer. Portainer offers an efficient web interface and it's faster and easier than the Command Line Interface (CLI).
 
